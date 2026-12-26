@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dtudo1pouco Assistência Técnica em Celulares e Variedades - Vale do Sol, Aparecida de Goiânia.">
+<title>Dtudo1pouco | Tecnologia & Variedades</title>
+<style>
+:root{--bg:#08090b;--card:#121419;--gold:#d8b66b;--gold2:#f4dfaa;--muted:#b5b4b1;--line:#37332a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f8f6f0;font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}
+.top{padding:10px 6%;background:#050506;border-bottom:1px solid #544322;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#c9c5bb;font-size:12px}
+header{position:sticky;top:0;z-index:9;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px;background:#090a0df2;backdrop-filter:blur(12px);border-bottom:1px solid #514324}
+.logo{font-size:25px;font-weight:900;letter-spacing:1px}.logo span{color:var(--gold)}.logo small{display:block;color:#aaa;font-size:9px;letter-spacing:3px;margin-top:4px}
+nav{display:flex;gap:24px;font-size:13px;color:#e4e0d6}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:linear-gradient(110deg,#b28b3f,#f2d99b);color:#17130a;padding:14px 21px;border-radius:3px;font-weight:800;font-size:12px;letter-spacing:.8px;border:0;cursor:pointer}
+.outline{display:inline-block;border:1px solid #8a7040;color:#f2e3c0;padding:13px 20px;border-radius:3px;font-weight:bold;font-size:12px}
+.hero{padding:78px 8%;min-height:560px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;background:radial-gradient(ellipse at 75% 48%,#5b451d55,transparent 42%),linear-gradient(120deg,#090a0d,#15151a 60%,#08090b);border-bottom:1px solid #514124}
+.kicker{color:var(--gold);font-size:11px;letter-spacing:4px;font-weight:bold}.hero h1{font-size:clamp(40px,5vw,68px);line-height:1.03;letter-spacing:-2px;margin:18px 0}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{max-width:540px;color:#c1bfc0;line-height:1.8;font-size:16px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.visual{height:370px;border:1px solid #80683a;border-radius:18px;background:linear-gradient(145deg,#25242a,#0a0b0f);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;box-shadow:0 25px 70px #000}.visual:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#d6ae5430;filter:blur(38px)}
+.phone{position:relative;width:125px;height:245px;border:5px solid #c5c3bb;border-radius:25px;background:linear-gradient(145deg,#2a2c37,#08090d);transform:rotate(-11deg);box-shadow:15px 20px 35px #000}.phone:before{content:"";position:absolute;inset:8px;border-radius:17px;background:radial-gradient(circle at 70% 25%,#e6c16c,#47375d 40%,#080a12 75%)}.phone.second{transform:rotate(11deg) translateX(-17px);border-color:#d8b66b}.phone.second:before{background:radial-gradient(circle at 30% 25%,#7897c9,#28345b 45%,#080a12 80%)}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:24px 6%;border-bottom:1px solid var(--line)}.trust div{text-align:center;color:#d8d5cd;font-size:13px}.trust b{display:block;color:var(--gold);margin-bottom:7px;font-size:14px}
+section{padding:68px 6%}.head{margin-bottom:27px}.head h2{font-size:31px;margin:10px 0}.head p{color:var(--muted);margin:0;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:25px;background:linear-gradient(145deg,#191a20,#0e1014);border:1px solid #34343a;border-radius:13px}.card .icon{font-size:32px}.card h3{color:var(--gold2);margin:14px 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+.callout{padding:34px;border:1px solid #786137;border-radius:14px;background:linear-gradient(110deg,#29200f,#111319 68%);display:flex;justify-content:space-between;align-items:center;gap:20px}.callout h2{margin:8px 0;font-size:27px}.callout p{color:var(--muted);line-height:1.6}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.about p{color:var(--muted);line-height:1.8}.address{padding:28px;background:#14161b;border:1px solid #403a2d;border-radius:13px}.address strong{color:var(--gold2)}
+footer{padding:36px 6%;background:#050608;border-top:1px solid #544322;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;color:#bcb9b1;font-size:13px}footer p{line-height:1.7}
+.float{position:fixed;right:20px;bottom:20px;background:#18b85a;color:white;padding:15px 20px;border-radius:30px;font-weight:bold;z-index:15;box-shadow:0 8px 30px #000}
+@media(max-width:850px){nav{display:none}.hero{grid-template-columns:1fr;padding:55px 6%}.visual{height:280px}.cards{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}}
+@media(max-width:540px){header{padding:14px 5%}.logo{font-size:20px}.hero{min-height:auto}.hero h1{font-size:43px}.visual{height:230px}.phone{height:175px;width:95px}.cards{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr;padding:20px 4%}.head h2{font-size:25px}.callout{display:block;padding:25px}.float{right:12px;bottom:12px;padding:13px 16px;font-size:13px}}
+</style>
+</head>
+<body>
+<div class="top"><span>📍 Vale do Sol · Aparecida de Goiânia – GO</span><span>Atendimento: consulte pelo WhatsApp</span></div>
+<header>
+<a class="logo" href="#inicio">Dtudo<span>1pouco</span><small>ASSISTÊNCIA TÉCNICA & VARIEDADES</small></a>
+<nav><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#variedades">Variedades</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="#contato">FALE CONOSCO ↗</a>
+</header>
+<main>
+<section class="hero" id="inicio">
+<div><div class="kicker">CUIDADO, TECNOLOGIA E PRATICIDADE</div><h1>Seu celular em boas mãos. <em>Seu dia mais fácil.</em></h1><p>Assistência técnica em celulares e variedades para facilitar sua rotina. Fale com a equipe, tire suas dúvidas e consulte os serviços e produtos disponíveis.</p><div class="actions"><a class="btn" href="https://wa.me/5562993516190?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20loja." target="_blank" rel="noopener">CHAMAR NO WHATSAPP →</a><a class="outline" href="#servicos">CONHECER A LOJA</a></div></div>
+<div class="visual" aria-label="Ilustração de dois smartphones"><div class="phone"></div><div class="phone second"></div></div>
+</section>
+<div class="trust"><div><b>✦ Atendimento próximo</b>Converse com a equipe</div><div><b>◇ Assistência técnica</b>Consulte seu serviço</div><div><b>⌁ Variedades</b>Consulte disponibilidade</div><div><b>★ Na sua região</b>Vale do Sol</div></div>
+<section id="servicos"><div class="head"><div class="kicker">COMO PODEMOS AJUDAR</div><h2>Assistência técnica em celulares</h2><p>Conte o que está acontecendo com seu aparelho e consulte a equipe sobre avaliação, prazo e orçamento.</p></div><div class="cards">
+<div class="card"><div class="icon">📱</div><h3>Avaliação de aparelhos</h3><p>Converse com a loja para explicar o problema e verificar as opções de atendimento.</p></div>
+<div class="card"><div class="icon">🔧</div><h3>Manutenção</h3><p>Consulte quais tipos de reparo são realizados, valores e disponibilidade de peças.</p></div>
+<div class="card"><div class="icon">🛡️</div><h3>Orientação e cuidado</h3><p>Tire dúvidas sobre o cuidado com seu smartphone e os serviços oferecidos.</p></div>
+</div></section>
+<section id="variedades"><div class="callout"><div><div class="kicker">MAIS PRATICIDADE PARA VOCÊ</div><h2>Variedades para o seu dia a dia</h2><p>Consulte os produtos disponíveis diretamente com a loja.</p></div><a class="btn" href="https://wa.me/5562993516190?text=Ol%C3%A1%21%20Quais%20produtos%20e%20acess%C3%B3rios%20voc%C3%AAs%20t%C3%AAm%20dispon%C3%ADveis%3F" target="_blank" rel="noopener">CONSULTAR PRODUTOS →</a></div></section>
+<section id="sobre" class="about"><div><div class="kicker">SOBRE A LOJA</div><h2>Dtudo1pouco</h2><p>A Dtudo1pouco Assistência Técnica em Celulares e Variedades está localizada no Vale do Sol, em Aparecida de Goiânia. A proposta desta página é facilitar o contato com a loja e ajudar você a consultar os serviços e produtos disponíveis.</p></div><div class="address"><div class="kicker">ONDE ESTAMOS</div><h3>Visite a loja</h3><p><strong>Rua Anisio Borate, Qd 04 Lt 06</strong><br>Vale do Sol, Aparecida de Goiânia – GO<br>CEP 74924-580</p><a class="outline" href="https://www.google.com/maps/search/?api=1&query=Dtudo1pouco%20Assist%C3%AAncia%20T%C3%A9cnica%20em%20Celulares%20e%20Variedades&query_place_id=ChIJDSMOihr7XpMRDbXlHKjMHJo" target="_blank" rel="noopener">VER NO MAPA ↗</a></div></section>
+<section id="contato"><div class="head"><div class="kicker">FALE COM A GENTE</div><h2>Vamos conversar?</h2><p>Peça informações sobre assistência técnica, produtos, horários e disponibilidade.</p></div><a class="btn" href="https://wa.me/5562993516190?text=Ol%C3%A1%21%20Encontrei%20o%20site%20da%20Dtudo1pouco%20e%20gostaria%20de%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WHATSAPP · (62) 99351-6190</a></section>
+</main>
+<footer><div><div class="logo">Dtudo<span>1pouco</span></div><p>Assistência Técnica em Celulares e Variedades</p></div><div><strong>Contato</strong><p>(62) 99351-6190<br>Vale do Sol, Aparecida de Goiânia – GO</p></div><div><strong>Informações</strong><p>Confirme horários, serviços e disponibilidade diretamente com a loja.<br>© 2026 Dtudo1pouco</p></div></footer>
+<a class="float" href="https://wa.me/5562993516190?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp</a>
+</body></html>
